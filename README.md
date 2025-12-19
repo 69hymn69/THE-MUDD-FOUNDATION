@@ -1,2 +1,2 @@
 # THE-MUDD-FOUNDATION
-technoaltruism on crack!!!
+VIVA LA ALTRUISM!!!
