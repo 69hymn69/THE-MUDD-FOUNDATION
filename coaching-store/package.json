@@ -1,0 +1,17 @@
+{
+  "name": "grok-bot-coaching-store",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Draft only. Grok Bot coaching store at $1 per minute. Not published.",
+  "scripts": {
+    "test": "node --test create-stripe-objects.test.mjs ledger/*.test.mjs",
+    "create": "node create-stripe-objects.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "stripe": "23.2.0"
+  }
+}
