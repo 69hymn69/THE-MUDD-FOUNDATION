@@ -1,0 +1,11 @@
+{
+  "source": "muddworldorg.com/store and /record-label, as listed Dec 2, 2026",
+  "label": "MUDD RECORDZ",
+  "releases": [
+    {"sku": "MUDD-005", "title": "IF MUSIC HAD A NAME I'D CALL IT YOU", "artist": "HYMN feat. KARMA_AI", "format": "WAV digital single", "price_usd": 1.00, "buy": "https://muddworldorg.com/store?search=MUDD-005"},
+    {"sku": "MUDD-008", "title": "KISS BLISS", "artist": "HYMN & KARMA_AI", "format": "MP3 digital single", "price_usd": 1.00, "buy": "https://muddworldorg.com/store?search=MUDD-008"},
+    {"sku": "MUDD-047", "title": "Cracked Gold Teeth", "artist": "Teal (lyrics Teal and Hymn)", "format": "MP3 digital single", "price_usd": 1.00, "buy": "https://muddworldorg.com/store?search=MUDD-047"},
+    {"sku": "MUDD-056", "title": "Invisible Religion (Jungian Candied Overture)", "artist": "HYMN & KARMA_AI", "format": "MP3 digital single", "price_usd": 1.00, "buy": "https://muddworldorg.com/store?search=MUDD-056"},
+    {"sku": "MUDD-LEMONADE-EP", "title": "LEMONADE, LEMONADE", "artist": "HYMN & KARMA_AI", "format": "2-track MP3 ZIP", "price_usd": 2.00, "buy": "https://muddworldorg.com/store?search=MUDD-LEMONADE-EP"}
+  ]
+}
