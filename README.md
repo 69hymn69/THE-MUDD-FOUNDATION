@@ -13,6 +13,6 @@ No tiers. No bundles. No free coaching.
 
 - `sandbox/`: the fire closet lab. Grok Bot copies experiments, sketches and the Master Investigation brief here, one way, from the Google Drive folder `relay-bus/BRIDGE-TEST-grokbot-1013`. `sandbox/SYNC.md` maps each Drive file to its repo path.
 - `data/mudd-records/`: the MUDD RECORDZ catalog (`catalog.json`) and where each record comes from (`SOURCES.md`).
-- `jenna/`: workspace for Jenna's project. The name and thesis are DRAFT pending Arthur. `jenna/SYNC.md` maps the fire closet Drive folder to this path.
+- `coaching-store/`: prepaid coaching minutes. Customers prepay any number of minutes, still $1 each, in 10, 30 or 60 minute packs.
 
 Learn more at https://muddworldorg.com

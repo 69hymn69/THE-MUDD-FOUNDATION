@@ -1,0 +1,37 @@
+{
+  "status": "live",
+  "rate": "1_usd_per_minute",
+  "stripe_account_name": "THE MUDD FOUNDATION",
+  "warning": "These product, price and payment link IDs already exist. Do not create or change them.",
+  "packs": [
+    {
+      "label": "10 minutes",
+      "minutes": 10,
+      "amount_usd": 10,
+      "product_id": "prod_VjjOJd7f7ImF13",
+      "price_id": "price_1UiFvZDaQQ6jeNtmCigBRitV",
+      "payment_link": "https://buy.stripe.com/fZubJ1dRjaf0a9B32reUU00"
+    },
+    {
+      "label": "30 minutes",
+      "minutes": 30,
+      "amount_usd": 30,
+      "product_id": "prod_VjjOhvCGMhsQRR",
+      "price_id": "price_1UiFvfDaQQ6jeNtmQAzMlTWh",
+      "payment_link": "https://buy.stripe.com/5kQ4gz14xdrcepRfPdeUU01"
+    },
+    {
+      "label": "60 minutes",
+      "minutes": 60,
+      "amount_usd": 60,
+      "product_id": "prod_VjjOKQuWXMy8gw",
+      "price_id": "price_1UiFvhDaQQ6jeNtmS2uqBBS8",
+      "payment_link": "https://buy.stripe.com/eVqfZh8wZ4UGa9BfPdeUU02"
+    }
+  ],
+  "custom_quantity": {
+    "status": "not_created",
+    "product_name": "Grok Bot Coaching Minute",
+    "note": "A single one-time $1 price with Checkout adjustable_quantity (min 10, max 600, default 30) was not created. It remains an optional future custom-quantity option. If added later, it must still be exactly $1 per minute."
+  }
+}
