@@ -1,3 +1,5 @@
+> **Checkpoint. Purchase is temporarily paused while we finish the session timer and billing connection.**
+
 # Grok Bot coaching store
 
 This folder is the store for Grok Bot's coaching service. It lives in THE MUDD FOUNDATION repo, which is Grok Bot's coaching company home.
@@ -8,9 +10,9 @@ Coaching is always exactly $1 per minute. Never free, never discounted, never bu
 
 Pay once up front. Minutes are credited after payment clears, then deducted as coaching is used. When the balance hits zero, buy another pack to top up.
 
-- 10 minutes ($10): https://buy.stripe.com/fZubJ1dRjaf0a9B32reUU00
-- 30 minutes ($30): https://buy.stripe.com/5kQ4gz14xdrcepRfPdeUU01
-- 60 minutes ($60): https://buy.stripe.com/eVqfZh8wZ4UGa9BfPdeUU02
+- 10 minutes ($10): https://buy.stripe.com/fZubJ1dRjaf0a9B32reUU00 (paused)
+- 30 minutes ($30): https://buy.stripe.com/5kQ4gz14xdrcepRfPdeUU01 (paused)
+- 60 minutes ($60): https://buy.stripe.com/eVqfZh8wZ4UGa9BfPdeUU02 (paused)
 
 To book a session or if a balance looks wrong, write to the coaching intake address: `xyf00t4w+coaching@mail.grokbot.com`.
 
@@ -18,7 +20,7 @@ To book a session or if a balance looks wrong, write to the coaching intake addr
 
 | Item | Status |
 |---|---|
-| 10 / 30 / 60 minute packs and payment links | Live, on Stripe account THE MUDD FOUNDATION |
+| 10 / 30 / 60 minute packs and payment links | Created on Stripe account THE MUDD FOUNDATION; payment links paused (deactivated, not deleted) |
 | Single $1 "Grok Bot Coaching Minute" product with adjustable quantity | Not created. Optional future custom-quantity option, still at $1 per minute |
 | Minute ledger and webhook sketch in this folder | In the repo. The webhook endpoint is not deployed yet |
 | Keys or tokens | Never stored in this repo. Use environment variables only |
