@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.local-token
+relays/
+test-results/

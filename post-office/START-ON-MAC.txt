@@ -1,0 +1,7 @@
+Relay Bus on your Mac (local only)
+1. Unzip this folder and open Terminal in it.
+2. npm install && npm install express && npm run build
+3. Pick your own secret and start it:
+   RELAY_TOKEN=pick-a-secret RELAY_PORT=18787 RELAY_INBOX=./relays/inbox node local-server.mjs
+4. Check it: curl http://127.0.0.1:18787/api/relay/unacked/all
+The coffee message is already in relays/inbox.

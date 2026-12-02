@@ -1,0 +1,18 @@
+Relay Bus files below were copied as text from Arthur Hymn Delos Santos's Google Drive work folder
+https://drive.google.com/drive/folders/1-SW3adzAiqWOp09Edshs0gAb1ccuu9xW
+(relay-bus 0.1.0). Text files were rebuilt on Dec 2, 2026; byte sizes matched the Drive listings.
+
+The zip files themselves were found on Drive but could not be binary-downloaded
+(box DownloadFile only accepts Gmail here; Drive read_file cannot extract zips):
+- relaybuscomplete.zip  https://drive.google.com/file/d/1JQA3zH1ijO8csS5SshEsfzexjkhyMkR1/view
+- relaybus.zip          https://drive.google.com/file/d/1AWYRHnlgYJfKdyTcv1xHKw2SH-tpxziY/view
+- relaybus0.1.0.zip     https://drive.google.com/file/d/1B89TbmLKhZdZycYq7DE1LYHAubTBID8G/view
+
+The original package has no start script, docker-compose, or standalone HTTP server.
+It exports an Express router (relay-bus/express). A localhost-only harness was added
+as local-server.mjs (not from Drive) and started on 127.0.0.1:18787.
+
+A separate, older in-memory Python bus (relay_bus.py, Drive id 1vW2-knkGFU1hnZqtWYRUFcxLkKWxI3gZ)
+is saved under python/relay_bus.py. It is not part of the 0.1.0 Node package and has no HTTP API.
+
+No GitHub zip was reachable without signing in to GitHub.
